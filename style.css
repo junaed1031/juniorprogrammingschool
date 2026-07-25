@@ -111,6 +111,15 @@ textarea {
   height: auto;
 }
 
+.nav-links a {
+  white-space: nowrap; /* এটি লেখাকে ভেঙে নিচের লাইনে যেতে দেবে না */
+  font-size: 15px; /* জায়গা বাঁচাতে ফন্ট সাইজ সামান্য ছোট করে দেখতে পারেন */
+}
+
+/* আইটেমগুলোর মাঝের গ্যাপ যদি খুব বেশি থাকে, তবে .nav-links ক্লাসে গ্যাপ একটু কমিয়ে দিন */
+.nav-links {
+  gap: 15px; /* আপনার স্ক্রিন অনুযায়ী মানানসই গ্যাপ দিন */
+}
 .nav-panel {
   display: flex;
   align-items: center;
@@ -222,6 +231,12 @@ textarea {
     radial-gradient(circle at 86% 22%, rgba(0, 173, 131, 0.12), transparent 25%),
     radial-gradient(circle at 50% 90%, rgba(255, 190, 18, 0.13), transparent 31%);
 }
+
+.hero-content h1 {
+  line-height: 1.3; /* লাইনগুলো কাছাকাছি আনার জন্য 1.3 বা 1.4 ব্যবহার করুন */
+  font-size: 4rem; /* যদি লেখাটি স্ক্রিনের তুলনায় অনেক বড় মনে হয়, তবে ফন্ট সাইজ একটু কমিয়ে অ্যাডজাস্ট করে নিন */
+}
+
 
 .hero::before,
 .hero::after {
